@@ -57,17 +57,8 @@
 
 ## 📊 Meine GitHub-Stats
 
-<!--LANGS:START-->
-```
-JavaScript  ████████████████░░░░   78.4 %
-CSS         ███░░░░░░░░░░░░░░░░░   12.7 %
-Go          █░░░░░░░░░░░░░░░░░░░    5.0 %
-HTML        ░░░░░░░░░░░░░░░░░░░░    2.3 %
-Java        ░░░░░░░░░░░░░░░░░░░░    1.4 %
-Shell       ░░░░░░░░░░░░░░░░░░░░    0.1 %
-```
-
-📦 4 Repos · ⭐ 4 Sterne · 👥 0 Follower
-<!--LANGS:END-->
+<p align="center">
+  <img src="stats.svg" alt="Meine GitHub-Stats" />
+</p>
 
 <p align="center"><sub>☕ <code>sudo make coffee</code></sub></p>
