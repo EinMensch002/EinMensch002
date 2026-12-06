@@ -55,21 +55,6 @@
   <img src="https://cdn.simpleicons.org/yubico/84BD00" alt="YubiKey" width="42" height="42" />
 </p>
 
-## 📈 Skill-Level
-
-<div align="center">
-
-| Bereich | Fortschritt |
-|:--|:--|
-| 🐧 Linux | <img src="https://progress-bar.xyz/80/?progress_color=7C3AED&width=250" alt="Linux 80 %" /> |
-| 🖥️ Homelab & Proxmox | <img src="https://progress-bar.xyz/70/?progress_color=7C3AED&width=250" alt="Homelab 70 %" /> |
-| 🔌 ESP32 & Elektronik | <img src="https://progress-bar.xyz/60/?progress_color=7C3AED&width=250" alt="ESP32 60 %" /> |
-| ⛏️ Minecraft-Plugins | <img src="https://progress-bar.xyz/60/?progress_color=7C3AED&width=250" alt="Minecraft 60 %" /> |
-| 🐳 Docker | <img src="https://progress-bar.xyz/50/?progress_color=7C3AED&width=250" alt="Docker 50 %" /> |
-| 💻 Bash | <img src="https://progress-bar.xyz/50/?progress_color=7C3AED&width=250" alt="Bash 50 %" /> |
-
-</div>
-
 ## 📊 Meine GitHub-Stats
 
 <!--LANGS:START-->
